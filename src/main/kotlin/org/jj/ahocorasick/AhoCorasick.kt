@@ -1,8 +1,8 @@
 package org.jj.ahocorasick
 
 class AhoCorasick internal constructor(
-    private val root: TrieNode,
-    private val ignoreCase: Boolean,
+    private val root: TrieNode = TrieNode(),
+    private val ignoreCase: Boolean = true,
 ) {
 
     fun search(text: String): List<Match> = searchSequence(text).toList()
